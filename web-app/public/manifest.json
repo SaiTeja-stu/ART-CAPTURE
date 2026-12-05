@@ -1,0 +1,17 @@
+{
+  "name": "Art Capture Admin",
+  "short_name": "Art Capture",
+  "description": "Founder Control Center for Art Capture Studio",
+  "start_url": "/admin",
+  "display": "standalone",
+  "background_color": "#05161A",
+  "theme_color": "#05161A",
+  "icons": [
+    {
+      "src": "/camera-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
